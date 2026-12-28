@@ -13,3 +13,9 @@ data/cache/
 *.npy
 *.npz
 .DS_Store
+
+# local planning notes
+.planning/
+CLAUDE.md
+.claude/
+tasks/*.md
